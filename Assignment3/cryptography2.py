@@ -1,4 +1,4 @@
-from crypotgraphy1 import MLSR
+from crptography1 import MLSR
 from time import perf_counter
 
 
